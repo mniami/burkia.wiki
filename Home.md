@@ -2,7 +2,7 @@
 
 As it is really small project I want to write only a few sentences explanation.
 
-At first this project is using 
+At first this project uses
 * Android Annotations
 * recyclerview-v7
 * appcompat-v7
